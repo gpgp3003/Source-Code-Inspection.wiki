@@ -130,9 +130,9 @@ moeda.
 3. O sistema informa o saldo atual. Caso
 de Uso é encerrado.
 
-### ## 1.4 Protótipos
+###  1.4 Protótipos
 
-### ## 1.4.1 Tela principal
+###  1.4.1 Tela principal
 
 SSiisstteemmaa ddee EEmmiissssããoo ddee PPaassssaaggeennss Saldo Atual
 R$ 2,00 Valor Inserir Emitir Troco
@@ -152,7 +152,7 @@ R$ 2,00 Valor Inserir Emitir Troco
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
 de uso.
 
-## ## **3 Inspeção**
+## **3 Inspeção**
 Crie um relatório com o resultado da inspeção deste documento. Liste os defeitos e
 apresente onde foram encontrados. Classifique os defeitos por categoria (veja tabela
 abaixo) e quanto à severidade (baixa/média/alta).
