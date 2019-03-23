@@ -73,9 +73,9 @@ Ações do Ator e Ações do Sistema
 * Identificador: CSU03
 * Nome: Solicitar troco
 * Atores: Cliente
-* Sumário: O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda.
+* Sumário: O cliente solicita o troco que é devolvido em papel-moeda. 
 * Complexidade: Fácil
-* Regras: de Negócio N/D
+* Regras de Negócio: O troco também é em nota de papel-moeda.
 * Pré-condições: N/D
 * Pós-condição: O valor em nota de papel-moeda é devolvido e o saldo disponível é zerado.
 * Pontos de Inclusão: N/D
